@@ -1,0 +1,11 @@
+{
+  "id": "feishu-sync",
+  "name": "Feishu Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.0.0",
+  "description": "Sync Feishu documents to Obsidian vault. Export wiki spaces, import documents, and keep your knowledge base in sync.",
+  "author": "hwdemtv",
+  "authorUrl": "https://github.com/hwdemtv",
+  "fundingUrl": "https://github.com/sponsors/hwdemtv",
+  "isDesktopOnly": true
+}

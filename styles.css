@@ -1,0 +1,386 @@
+/* Feishu Sync Styles */
+
+.feishu-sync-container {
+  padding: 12px;
+  font-size: 14px;
+}
+
+/* Section Header */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--background-modifier-border);
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+/* Auth Section */
+.auth-section {
+  margin-bottom: 20px;
+}
+
+.auth-form {
+  display: flex;
+  gap: 8px;
+}
+
+.account-select {
+  flex: 1;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  color: var(--text-normal);
+}
+
+.add-account-btn {
+  padding: 6px 12px;
+  background: var(--interactive-accent);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-account-btn:hover {
+  background: var(--interactive-accent-hover);
+}
+
+/* Import Section */
+.import-section {
+  margin-bottom: 20px;
+}
+
+.input-group {
+  display: flex;
+  gap: 8px;
+}
+
+.url-input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-normal);
+}
+
+.import-btn {
+  padding: 8px 16px;
+  background: var(--interactive-accent);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.import-btn:hover {
+  background: var(--interactive-accent-hover);
+}
+
+/* Wiki Section */
+.wiki-section {
+  margin-bottom: 20px;
+}
+
+.wiki-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.wiki-empty {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.wiki-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.wiki-item:hover {
+  background: var(--background-secondary);
+}
+
+.wiki-icon {
+  margin-right: 8px;
+}
+
+.wiki-name {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wiki-actions {
+  display: none;
+}
+
+.wiki-item:hover .wiki-actions {
+  display: block;
+}
+
+.export-btn {
+  padding: 4px 10px;
+  font-size: 12px;
+  background: var(--background-modifier-border);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.export-btn:hover {
+  background: var(--interactive-accent);
+  color: white;
+}
+
+/* Document Tree */
+.doc-tree {
+  margin-left: 20px;
+  border-left: 1px solid var(--background-modifier-border);
+  padding-left: 12px;
+  margin-top: 8px;
+}
+
+.doc-item {
+  display: flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.doc-item:hover {
+  background: var(--background-secondary);
+}
+
+.doc-more {
+  padding: 8px;
+  color: var(--text-muted);
+  font-style: italic;
+  font-size: 12px;
+}
+
+/* Progress Section */
+.progress-section {
+  margin-top: 20px;
+}
+
+.progress-section.hidden {
+  display: none;
+}
+
+.progress-bar {
+  height: 6px;
+  background: var(--background-modifier-border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--interactive-accent);
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* Loading State */
+.loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Settings Section */
+.feishu-sync-settings-section {
+  margin-bottom: 20px;
+}
+
+.feishu-sync-settings-header {
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  cursor: pointer;
+  font-weight: 600;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.feishu-sync-settings-header::before {
+  content: '▶';
+  margin-right: 8px;
+  font-size: 10px;
+  transition: transform 0.2s;
+}
+
+.feishu-sync-settings-content {
+  padding-top: 12px;
+}
+
+/* License Status */
+.feishu-sync-license-status {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.feishu-sync-license-status.is-pro {
+  background: rgba(76, 175, 80, 0.1);
+  border: 1px solid rgba(76, 175, 80, 0.3);
+}
+
+.feishu-sync-license-status.is-free {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.feishu-sync-license-badge {
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.feishu-sync-license-badge.is-pro {
+  background: #4CAF50;
+  color: white;
+}
+
+.feishu-sync-license-badge.is-free {
+  background: var(--background-modifier-border);
+}
+
+.feishu-sync-lic.progress-text {
+  font-size: 0.8em;
+  color: var(--text-muted);
+}
+
+/* Auth Guide */
+.auth-guide {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: var(--background-secondary);
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+}
+
+.auth-guide h4 {
+  margin: 0 0 10px 0;
+  color: var(--text-accent);
+}
+
+.auth-guide ul {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 0.9em;
+  color: var(--text-muted);
+}
+
+.auth-guide li {
+  margin-bottom: 5px;
+}
+
+.auth-guide a {
+  color: var(--text-accent);
+  text-decoration: none;
+}
+
+.auth-guide a:hover {
+  text-decoration: underline;
+}
+
+/* Auth Actions */
+.auth-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+
+.edit-account-btn, .delete-account-btn {
+  flex: 1;
+  padding: 4px 10px;
+  font-size: 0.9em;
+}
+
+.delete-account-btn {
+  color: var(--text-error);
+}
+
+.delete-account-btn:hover {
+  background-color: var(--background-modifier-error);
+  color: white;
+}
+
+/* License Input */
+.feishu-sync-license-input {
+  font-family: monospace;
+}
+
+.feishu-sync-eye-icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* License Benefits */
+.feishu-sync-license-benefits {
+  margin-top: 16px;
+  padding: 12px;
+  background: var(--background-secondary);
+  border-radius: 8px;
+}
+
+.feishu-sync-license-benefits-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.feishu-sync-license-benefits-list {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.feishu-sync-license-benefits-footer {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.feishu-sync-license-benefits-footer a {
+  color: var(--interactive-accent);
+}
+
+/* Settings Footer */
+.feishu-sync-settings-footer {
+  margin-top: 32px;
+  padding-top: 16px;
+  border-top: 1px solid var(--background-modifier-border);
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.feishu-sync-settings-footer a {
+  color: var(--interactive-accent);
+}

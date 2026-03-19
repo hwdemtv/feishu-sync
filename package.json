@@ -1,0 +1,34 @@
+{
+  "name": "feishu-sync",
+  "version": "0.1.0",
+  "description": "Sync Feishu documents to Obsidian vault",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs --production",
+    "version": "node version-bump.mjs && git add manifest.json versions.json",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "obsidian",
+    "feishu",
+    "lark",
+    "sync",
+    "markdown"
+  ],
+  "author": "hwdemtv",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@vitest/ui": "^2.1.8",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.20.0",
+    "jsdom": "^29.0.0",
+    "obsidian": "latest",
+    "typescript": "^5.0.0",
+    "vitest": "^2.1.8"
+  },
+  "dependencies": {
+    "node-machine-id": "^1.1.12"
+  }
+}
